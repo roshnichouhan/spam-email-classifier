@@ -154,7 +154,7 @@ pydub==0.25.1
 pyee==13.0.0
 PyGetWindow==0.0.9
 Pygments==2.19.2
-PyJWT==2.12.1
+PyJWT==2.13.0
 PyMsgBox==2.0.1
 PyMySQL==1.0.3
 pyparsing==3.2.5
