@@ -103,7 +103,7 @@ markdown-it-py==4.0.0
 MarkupSafe==3.0.3
 matplotlib==3.10.7
 matplotlib-inline==0.2.1
-mcp==1.26.0
+mcp==1.28.1
 mdurl==0.1.2
 mistune==3.1.4
 more-itertools==10.8.0
