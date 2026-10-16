@@ -191,7 +191,7 @@ scikit-learn==1.8.0
 scipy==1.16.3
 seaborn==0.13.2
 Send2Trash==1.8.3
-setuptools==80.9.0
+setuptools==83.0.0
 sgmllib3k==1.0.0
 shellingham==1.5.4
 Silence==2.2.0
